@@ -1,0 +1,15 @@
+.env
+/data
+.DS_Store
+node_modules
+dist
+/build
+*.log
+*.tmp
+.vscode
+.idea
+*.swp
+coverage
+*.bak
+*.old
+Thumbs.db
